@@ -1,0 +1,106 @@
+body{
+font-family:'Segoe UI',sans-serif;
+background: linear-gradient(135deg,#5459a6,#f87c00);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+.container{
+background: rgba(255,255,255,0.15);
+backdrop-filter: blur(10px);
+padding:35px;
+border-radius:15px;
+width:360px;
+text-align:center;
+color:white;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+h1{
+margin-bottom:25px;
+}
+
+.display{
+display:flex;
+margin-bottom:20px;
+}
+
+.display input{
+flex:1;
+padding:12px;
+font-size:16px;
+border:none;
+outline:none;
+border-radius:6px 0 0 6px;
+}
+
+.display button{
+padding:12px;
+background:#00c6ff;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:0 6px 6px 0;
+transition:0.3s;
+}
+
+.display button:hover{
+background:#0096c7;
+}
+
+.settings{
+text-align:left;
+}
+
+.options{
+margin:10px 0;
+display:flex;
+flex-direction:column;
+gap:6px;
+}
+
+.generate{
+width:100%;
+padding:12px;
+background:#00e676;
+color:black;
+border:none;
+cursor:pointer;
+border-radius:6px;
+font-size:16px;
+margin-top:10px;
+transition:0.2s;
+}
+
+.generate:hover{
+background:#00c853;
+}
+
+.generate:active{
+transform:scale(0.95);
+}
+
+.strength-bar{
+width:100%;
+height:8px;
+background:#ddd;
+border-radius:10px;
+margin-top:15px;
+}
+
+#strengthBar{
+height:8px;
+width:0%;
+background:red;
+border-radius:10px;
+transition:0.3s;
+}
+
+#strengthText{
+text-align:center;
+margin-top:8px;
+font-weight:bold;
+}
